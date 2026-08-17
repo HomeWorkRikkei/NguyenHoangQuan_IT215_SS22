@@ -1,0 +1,7 @@
+# requirements.txt
+fastapi
+uvicorn
+pyjwt
+bcrypt
+python-dotenv
+pydantic
